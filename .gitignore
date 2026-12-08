@@ -1,0 +1,8 @@
+node_modules/
+out/
+dist/
+release/
+.env
+*.log
+# your own photo stays on your PC (scripts/make_avatar_assets.py output backups)
+private/
